@@ -47,7 +47,7 @@ const CTA_GRAVITY = { top: 130, right: 260, bottom: 130, left: 130 };
  * over them, so the pull only ever covers the last few pixels of the journey
  * and never the thing itself.
  *
- * Running copy is DM Sans. OffBit is a display face; below about 20px its
+ * Running copy is DM Sans. Geist Pixel is a display face; below about 20px its
  * counters close up and paragraph text stops being comfortable to read.
  */
 export const Intro = ({ setCursor }) => {
@@ -96,7 +96,7 @@ export const Intro = ({ setCursor }) => {
           {/* The hand is kept on the same line as the last word. Left to wrap
               it dropped onto a line of its own and collided with the descenders
               above it, because the display leading is tighter than 1. */}
-          <h1 className='mb-[18px] font-offbit101Bold text-[clamp(44px,5.2vw,88px)] leading-[.95] tracking-[-.01em] text-ultra'>
+          <h1 className='mb-[18px] font-geistSquare font-bold text-[clamp(44px,5.2vw,88px)] leading-[.95] tracking-[-.01em] text-ultra'>
             {'Hey, I’m '}
             <span className='whitespace-nowrap'>
               Kevin
@@ -110,7 +110,7 @@ export const Intro = ({ setCursor }) => {
             </span>
           </h1>
 
-          <h2 className='mb-[clamp(26px,3.6vh,38px)] min-h-[1.1em] font-offbit101Bold text-[clamp(28px,3.4vw,46px)] leading-[1.05] text-ultra'>
+          <h2 className='mb-[clamp(26px,3.6vh,38px)] min-h-[1.1em] font-geistSquare font-bold text-[clamp(28px,3.4vw,46px)] leading-[1.05] text-ultra'>
             {/* Inline-block so the field is the width of the words rather than
                 the width of the column — a full-width target would aim the
                 cursor from halfway across the page — and a fixed width, so it

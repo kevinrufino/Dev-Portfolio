@@ -15,8 +15,8 @@ const ProjectPreview = () => {
   if (!project || !project.liveLink) {
     return (
       <div className="w-full h-screen bg-acid text-ultra flex flex-col items-center justify-center gap-4">
-        <h1 className="font-offbit101Bold text-4xl">Preview not available</h1>
-        <Link to={`/projects/${slug}`} className="font-offbit101Bold underline">
+        <h1 className="font-geistSquare font-bold text-4xl">Preview not available</h1>
+        <Link to={`/projects/${slug}`} className="font-geistSquare font-bold underline">
           ← Back to project
         </Link>
       </div>
@@ -29,11 +29,11 @@ const ProjectPreview = () => {
       <div className="bg-acid text-ultra px-4 md:px-8 py-3 md:py-4 flex items-center justify-between border-b-2 border-ultra">
         <Link
           to={`/projects/${slug}`}
-          className="font-offbit101Bold text-base md:text-lg hover:underline"
+          className="font-geistSquare font-bold text-base md:text-lg hover:underline"
         >
           ← Back
         </Link>
-        <p className="font-offbitDot text-xs md:text-sm tracking-[0.25em] uppercase">
+        <p className="font-geistCircle text-xs md:text-sm tracking-[0.25em] uppercase">
           {project.title} — Live Preview
         </p>
       </div>

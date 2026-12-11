@@ -31,7 +31,7 @@ const Button = ({
   children,
   ...props
 }) => {
-  const baseClasses = 'font-offbit101Bold transition-all duration-200 focus:outline-none';
+  const baseClasses = 'font-geistSquare font-bold transition-all duration-200 focus:outline-none';
   
   const variantClasses = {
     primary: 'bg-blue-500 text-white hover:bg-blue-600 focus:ring-2 focus:ring-blue-500',

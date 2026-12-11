@@ -99,7 +99,7 @@ export const Footer = ({ setCursor }) => {
             <p className='type-label mb-[26px] text-charcoal-muted'>
               03 — Contact
             </p>
-            <h2 className='mb-[clamp(26px,3.4vh,36px)] font-offbit101Bold text-[clamp(44px,5.4vw,82px)] leading-[.92] tracking-[-.01em] text-charcoal-ink'>
+            <h2 className='mb-[clamp(26px,3.4vh,36px)] font-geistSquare font-bold text-[clamp(44px,5.4vw,82px)] leading-[.92] tracking-[-.01em] text-charcoal-ink'>
               {'Let’s connect.'}
             </h2>
             <p className='type-body mb-[clamp(30px,4vh,42px)] text-[15px] leading-[1.8] text-charcoal-muted'>

@@ -37,7 +37,7 @@ const ICONS = { eye: EyeIcon };
  * animated: it arrives and leaves smoothly, and a change of subject re-plays
  * the arrival.
  *
- * Set in the body face rather than the display one. OffBit is wide and loud
+ * Set in the body face rather than the display one. Geist Pixel is wide and loud
  * at any size, and a label that names what is under the pointer should be
  * read at a glance and then ignored.
  */
