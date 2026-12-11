@@ -43,11 +43,8 @@ html {
 
 body {
   margin: 0;
-  /* "OffBit Punctuation" draws the marks OffBit has no glyphs for — declared
-     in public/index.html. */
-  font-family: "OffBit-Regular", "OffBit Punctuation", -apple-system, BlinkMacSystemFont,
-    "Segoe UI",
-    "Roboto", "Helvetica Neue", sans-serif;
+  font-family: "Geist Pixel Square", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -385,12 +382,12 @@ code {
 }
 
 /* ── type roles (G4) ──────────────────────────────────────────────────────
-   OffBit-101-Bold is a display face: it sets headings and nothing else.
-   OffBit-Dot carries the numbered section eyebrows. Running copy is DM Sans —
+   Geist Pixel Square is a display face: it sets headings and nothing else.
+   Geist Pixel Circle carries the numbered section eyebrows. Running copy is DM Sans —
    the pixel faces were never drawn for paragraph text and lose legibility
    below ~20px. */
 .type-label {
-  font-family: "OffBit-Dot", "OffBit Punctuation", monospace;
+  font-family: "Geist Pixel Circle", monospace;
   font-size: 11px;
   letter-spacing: 0.3em;
   text-transform: uppercase;

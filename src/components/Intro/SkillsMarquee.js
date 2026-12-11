@@ -19,12 +19,12 @@ const Segment = ({ ariaHidden = false }) => (
     className='flex shrink-0 flex-row whitespace-nowrap'
     aria-hidden={ariaHidden || undefined}
   >
-    <p className='m-2 font-offbit101Bold lg:m-4'>{'skills: '}</p>
-    <p className='m-2 font-offbit101 lg:m-4'>
+    <p className='m-2 font-geistSquare font-bold lg:m-4'>{'skills: '}</p>
+    <p className='m-2 font-geistSquare lg:m-4'>
       {'html, css, javascript, typescript, react, three.js'}
     </p>
-    <p className='m-2 font-offbit101Bold lg:m-4'>{'soft skills: '}</p>
-    <p className='m-2 font-offbit101 lg:m-4'>
+    <p className='m-2 font-geistSquare font-bold lg:m-4'>{'soft skills: '}</p>
+    <p className='m-2 font-geistSquare lg:m-4'>
       {'nerd 🤓, designer, gamer, music producer, sneaker collector'}
     </p>
   </div>

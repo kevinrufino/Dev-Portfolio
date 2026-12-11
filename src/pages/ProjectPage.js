@@ -342,7 +342,7 @@ const ProjectPageBody = () => {
   if (!project) {
     return (
       <main className='flex min-h-screen flex-col items-center justify-center gap-6 bg-charcoal px-6 text-charcoal-ink'>
-        <h1 className='m-0 font-offbit101Bold text-[clamp(36px,6vw,72px)]'>
+        <h1 className='m-0 font-geistSquare font-bold text-[clamp(36px,6vw,72px)]'>
           No such project.
         </h1>
         <Link to='/' className='type-body text-acid underline'>
@@ -406,7 +406,7 @@ const ProjectPageBody = () => {
             }
             onMouseEnter={() => setNavHot(0)}
             onMouseLeave={() => setNavHot(-1)}
-            className='pointer-events-auto relative border-0 bg-transparent px-[10px] py-2 font-offbit101Bold text-xl transition-colors duration-200'
+            className='pointer-events-auto relative border-0 bg-transparent px-[10px] py-2 font-geistSquare font-bold text-xl transition-colors duration-200'
             style={{ color: navHot === 0 ? '#1e1e1e' : '#ffffff' }}
           >
             ← selected work
@@ -422,7 +422,7 @@ const ProjectPageBody = () => {
               }}
               onMouseEnter={() => setNavHot(1)}
               onMouseLeave={() => setNavHot(-1)}
-              className='pointer-events-auto relative px-[10px] py-2 font-offbit101Bold text-xl transition-colors duration-200'
+              className='pointer-events-auto relative px-[10px] py-2 font-geistSquare font-bold text-xl transition-colors duration-200'
               style={{ color: navHot === 1 ? '#1e1e1e' : '#ffffff' }}
             >
               live ↗
@@ -514,7 +514,7 @@ const ProjectPageBody = () => {
                 as='h1'
                 path={['display']}
                 placeholder='Project name'
-                className='m-0 mb-5 font-offbit101Bold text-[clamp(52px,10vw,168px)] leading-[.86] tracking-[-.02em] text-white [text-wrap:balance]'
+                className='m-0 mb-5 font-geistSquare font-bold text-[clamp(52px,10vw,168px)] leading-[.86] tracking-[-.02em] text-white [text-wrap:balance]'
               >
                 {display}
               </Editable>
@@ -672,7 +672,7 @@ const ProjectPageBody = () => {
               aria-label='Case study status'
               className='flex min-h-[46svh] flex-col items-center justify-center gap-6 px-6 py-[clamp(64px,14vh,150px)] text-center'
             >
-              <h2 className='m-0 font-offbit101Bold text-[clamp(36px,6vw,72px)] leading-[.94] text-charcoal-ink'>
+              <h2 className='m-0 font-geistSquare font-bold text-[clamp(36px,6vw,72px)] leading-[.94] text-charcoal-ink'>
                 {PROJECT_NOTICE.text}
               </h2>
             </section>
@@ -712,7 +712,7 @@ const ProjectPageBody = () => {
               clipped to how far the sweep has come, so nothing moves. */}
             <Link
               to={`/projects/${toSlug(next.title)}`}
-              className='sweep-cta m-0 mb-5 inline-block font-offbit101Bold text-[clamp(38px,7vw,110px)] leading-[.9] tracking-[-.02em] text-charcoal'
+              className='sweep-cta m-0 mb-5 inline-block font-geistSquare font-bold text-[clamp(38px,7vw,110px)] leading-[.9] tracking-[-.02em] text-charcoal'
             >
               {nextName}{' '}
               <span ref={nextFx} className='sweep-cta__mark'>

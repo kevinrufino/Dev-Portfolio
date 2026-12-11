@@ -317,7 +317,7 @@ const HomeNav = ({ setCursor }) => {
         />
       </div>
 
-      <ul className='relative flex items-center gap-0.5 list-none m-0 p-0 font-offbit101Bold text-[22px] leading-none text-white'>
+      <ul className='relative flex items-center gap-0.5 list-none m-0 p-0 font-geistSquare font-bold text-[22px] leading-none text-white'>
         {NAV_LINKS.map((link, i) => (
           <li key={link.label}>
             <button

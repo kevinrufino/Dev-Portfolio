@@ -37,7 +37,7 @@ const BlockHead = ({ num, label, title, note, i }) => {
         as='h2'
         path={at(i, 'title')}
         placeholder='Heading'
-        className='m-0 font-offbit101Bold text-[clamp(30px,4.2vw,60px)] leading-[.98] tracking-[-.015em] text-white [text-wrap:balance]'
+        className='m-0 font-geistSquare font-bold text-[clamp(30px,4.2vw,60px)] leading-[.98] tracking-[-.015em] text-white [text-wrap:balance]'
       >
         {title}
       </Editable>
@@ -98,7 +98,7 @@ const Paragraphs = ({ paras, pull, i }) => {
           as='p'
           path={at(i, 'pull')}
           placeholder='Pull quote'
-          className='m-0 mt-[clamp(28px,4vh,42px)] max-w-[26ch] font-offbit101Bold text-[clamp(24px,2.6vw,38px)] leading-[1.14] text-acid [text-wrap:balance]'
+          className='m-0 mt-[clamp(28px,4vh,42px)] max-w-[26ch] font-geistSquare font-bold text-[clamp(24px,2.6vw,38px)] leading-[1.14] text-acid [text-wrap:balance]'
         >
           {pull}
         </Editable>
@@ -261,7 +261,7 @@ const Moment = ({ item, i, j, count }) => {
           as='h3'
           path={path('title')}
           placeholder='What was decided'
-          className='m-0 font-offbit101Bold text-[clamp(21px,2.1vw,30px)] leading-[1.1] text-white [text-wrap:balance]'
+          className='m-0 font-geistSquare font-bold text-[clamp(21px,2.1vw,30px)] leading-[1.1] text-white [text-wrap:balance]'
         >
           {item.title}
         </Editable>
@@ -363,7 +363,7 @@ const ImpactFigure = ({ item, i, j, count }) => {
     <div
       className={`bg-charcoal px-[clamp(20px,3vw,34px)] pb-[clamp(10px,2vw,20px)] pr-[clamp(20px,3vw,44px)] pt-[clamp(24px,3vw,38px)] ${edit ? 'pedit-host' : ''}`.trim()}
     >
-      <p className='m-0 mb-4 font-offbit101Bold text-[clamp(46px,6.4vw,96px)] leading-[.94] tracking-[-.02em] text-acid'>
+      <p className='m-0 mb-4 font-geistSquare font-bold text-[clamp(46px,6.4vw,96px)] leading-[.94] tracking-[-.02em] text-acid'>
         {edit ? (
           // A number you cannot type into is not editable, and an odometer is
           // exactly that. While editing it is the figure itself, at the same

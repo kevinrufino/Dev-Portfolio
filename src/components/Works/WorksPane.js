@@ -561,7 +561,7 @@ const WorksPane = ({ id = 'projects', className = '' }) => {
               </p>
               <h2
                 data-t-color='ink'
-                className='m-0 font-offbit101Bold text-[clamp(40px,5.4vw,80px)] leading-[.92] tracking-[-.01em]'
+                className='m-0 font-geistSquare font-bold text-[clamp(40px,5.4vw,80px)] leading-[.92] tracking-[-.01em]'
                 style={{ color: palette.ink }}
               >
                 Selected work.
@@ -572,7 +572,7 @@ const WorksPane = ({ id = 'projects', className = '' }) => {
               ref={catNavRef}
               role='group'
               aria-label='Project category'
-              className='relative flex items-center gap-[2px] font-offbit101Bold text-[22px] leading-none'
+              className='relative flex items-center gap-[2px] font-geistSquare font-bold text-[22px] leading-none'
             >
               <GooPills
                 rects={catRects}
@@ -708,7 +708,7 @@ const WorksPane = ({ id = 'projects', className = '' }) => {
                           className='block min-w-0 flex-1 border-0 bg-transparent py-[18px] text-left transition-colors duration-150'
                           style={{ color: on ? palette.accent : palette.rowIdle }}
                         >
-                          <span className='block font-offbit101Bold text-[clamp(24px,2.6vw,40px)] leading-[1.02] tracking-[-.01em]'>
+                          <span className='block font-geistSquare font-bold text-[clamp(24px,2.6vw,40px)] leading-[1.02] tracking-[-.01em]'>
                             {row.display}
                           </span>
                           <span

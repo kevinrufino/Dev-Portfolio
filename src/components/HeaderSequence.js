@@ -71,7 +71,7 @@ export const HeaderSequence = ({
             <PixelWaterFill pct={pct} />
           </div>
           <div
-            className={`text-[#3e3bf4] text-3xl font-bold font-offbit101Bold mb-4 transition-opacity duration-500 ${
+            className={`text-[#3e3bf4] text-3xl font-bold font-geistSquare mb-4 transition-opacity duration-500 ${
               filling ? 'opacity-0' : 'opacity-100'
             }`}
           >
